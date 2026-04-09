@@ -20,6 +20,7 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "package": "cl.paginaslm.appspanel",
       "edgeToEdgeEnabled": true
     },
     "web": {
